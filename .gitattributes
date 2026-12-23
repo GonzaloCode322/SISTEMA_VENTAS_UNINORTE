@@ -1,0 +1,12 @@
+# Normalizar archivos propios de texto entre Windows y Linux.
+/*.md text eol=lf
+/LICENSE text eol=lf
+/*.php text eol=lf
+/config/*.php text eol=lf
+/controller/*.php text eol=lf
+/model/*.php text eol=lf
+/view/**/*.php text eol=lf
+/view/**/*.js text eol=lf
+/database/*.sql text eol=lf
+/docs/*.md text eol=lf
+/docs/*.html text eol=lf
